@@ -1,6 +1,5 @@
 {
   "name": "skill-vibe",
   "version": "1.0.0",
-  "description": "Delegate coding tasks from Claude Code to Mistral Vibe CLI (Devstral 2.1)",
-  "skills": "./skills/"
+  "description": "Delegate coding tasks from Claude Code to Mistral Vibe CLI (Devstral 2.1)"
 }
