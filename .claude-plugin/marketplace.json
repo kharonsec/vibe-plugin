@@ -1,0 +1,20 @@
+{
+  "name": "vibe-plugin",
+  "owner": {
+    "name": "kharonsec"
+  },
+  "metadata": {
+    "description": "Delegate coding tasks from Claude Code to Mistral Vibe CLI (Devstral 2.1) for cost-efficient execution",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "skill-vibe",
+      "source": "./plugins/skill-vibe",
+      "description": "Delegate coding tasks from Claude Code to Mistral Vibe CLI (Devstral 2.1)",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["vibe", "mistral", "devstral", "delegation", "cost-saving"]
+    }
+  ]
+}

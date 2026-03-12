@@ -23,7 +23,7 @@ curl -LsSf https://mistral.ai/vibe/install.sh | bash
 ### Option 1: Standalone Skill Installation
 
 ```bash
-git clone --depth 1 https://github.com/YOUR_USERNAME/skill-vibe.git /tmp/skill-vibe-tmp && \
+git clone --depth 1 https://github.com/kharonsec/vibe-plugin.git /tmp/skill-vibe-tmp && \
 mkdir -p ~/.claude/skills && \
 cp -r /tmp/skill-vibe-tmp/plugins/skill-vibe/skills/vibe ~/.claude/skills/vibe && \
 rm -rf /tmp/skill-vibe-tmp
@@ -34,8 +34,8 @@ rm -rf /tmp/skill-vibe-tmp
 If Claude Code's plugin marketplace is available:
 
 ```
-/plugin marketplace add YOUR_USERNAME/skill-vibe
-/plugin install skill-vibe@skill-vibe
+/plugin marketplace add kharonsec/vibe-plugin
+/plugin install skill-vibe@vibe-plugin
 ```
 
 ## Usage
